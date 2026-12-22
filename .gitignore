@@ -3,6 +3,21 @@
 # dependencies
 node_modules/
 
+# Android build artifacts (if you ever track /android)
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+android/.cxx/
+
+# Large offline routing & map assets
+tiles.tar
+*.pmtiles
+*.mbtiles
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+
 # Expo
 .expo/
 dist/

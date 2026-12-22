@@ -1,0 +1,9 @@
+{
+  "name": "ValhallaModule",
+  "platforms": ["android"],
+  "android": {
+    "modules": [
+      "com.anonymous.ValhallaOffline.ValhallaModule"
+    ]
+  }
+}
